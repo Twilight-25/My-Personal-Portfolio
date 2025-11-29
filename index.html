@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Christian Mendoza — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="portfolio-wrap" role="application" aria-label="Christian Mendoza portfolio">
+    <!-- LEFT NAV -->
+    <aside class="left-nav" aria-label="Navigation">
+      <div class="profile-photo" title="Christian Mendoza profile photo">
+  <img src="profile.png" alt="Profile photo of Christian Mendoza">
+</div>
+
+      <div class="name" aria-hidden="false">
+        <h1>Christian Mendoza</h1>
+        <p>Web Developer & Designer</p>
+      </div>
+
+      <nav class="nav-buttons" role="navigation" aria-label="Portfolio sections">
+        <button class="nav-btn active" data-target="about"><span class="dot" aria-hidden="true"></span> About</button>
+        <button class="nav-btn" data-target="education"><span class="dot" aria-hidden="true"></span> Education</button>
+        <button class="nav-btn" data-target="skills"><span class="dot" aria-hidden="true"></span> Skills</button>
+        <button class="nav-btn" data-target="projects"><span class="dot" aria-hidden="true"></span> Projects</button>
+        <button class="nav-btn" data-target="contact"><span class="dot" aria-hidden="true"></span> Contacts</button>
+      </nav>
+
+      <div class="small-note" aria-hidden="true">
+        Personal Portfolio
+      </div>
+    </aside>
+
+    <!-- RIGHT CONTENT AREA -->
+    <main class="content-area">
+      <div class="content-header">
+        <div>
+          <div class="section-title" id="sectionTitle">About</div>
+          <div class="section-sub" id="sectionSub">Short bio & overview</div>
+        </div>
+      </div>
+
+      <div id="contentBox" class="content-box" tabindex="0" aria-live="polite">
+        <!-- About Panel -->
+        <div id="about" class="content-panel fade-in">
+          <h3>Professional Summary</h3>
+          <p>I am a dedicated and motivated BSU Lipa student with a strong passion for technology, digital creativity, and continuous self‑improvement. I enjoy learning new tools and exploring innovative solutions, whether it’s through web development, multimedia tasks, or school projects. I value clean work, organized output, and effective communication, and I always aim to create meaningful results that reflect both skill and character.</p>
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>Student: Batangas State University — Lipa Campus</li>
+            <li>Course: Bachelor of Industrial Technology — 3rd Year</li>
+            <li>Familiar with: Web development (HTML/CSS/JS), Arduino prototyping, multimedia design</li>
+          </ul>
+        </div>
+
+        <!-- Education Panel -->
+        <div id="education" class="content-panel" style="display:none;">
+          <h3>Education</h3>
+          <p><strong>Batangas State University – Lipa Campus</strong></p>
+          <p>Bachelor of Industrial Technology – 3rd Year</p>
+          <ul>
+            <li>Consistent excellent performance in major subjects</li>
+            <li>Strong foundation in programming, multimedia, and application development</li>
+            <li>Actively participates in group projects and collaborative tasks</li>
+          </ul>
+        </div>
+
+        <!-- Skills Panel -->
+        <div id="skills" class="content-panel" style="display:none;">
+          <h3>Skills</h3>
+          <ul>
+            <li>HTML <span class="skill-bar"><span style="width:60%"></span></span></li>
+            <li>CSS <span class="skill-bar"><span style="width:61%"></span></span></li>
+            <li>JavaScript <span class="skill-bar"><span style="width:72%"></span></span></li>
+            <li>Arduino <span class="skill-bar"><span style="width:60%"></span></span></li>
+          </ul>
+          <h4>Soft Skills</h4>
+          <ul>
+            <li>Team collaboration</li>
+            <li>Time management</li>
+            <li>Attention to detail</li>
+          </ul>
+        </div>
+
+        <!-- Projects Panel -->
+        <div id="projects" class="content-panel" style="display:none;">
+          <h3>Selected Projects</h3>
+          <div class="project">
+            <h4>BITBOT — BSU Information Provider Chatbot</h4>
+            <p>BITBOT is a smart chatbot designed to provide information about the CET Department at BSU Lipa Campus. Users can easily ask about teachers, professors, or campus officials such as deans, and BITBOT responds with accurate and organized answers. This project highlights skills in programming, chatbot logic, and user-friendly interface design.</p>
+          </div>
+          <div class="project">
+            <h4>Smart CoinBank — Arduino-Based Coin Detection System</h4>
+            <p>A coinbank equipped with a sensor that detects coins as they are inserted. For example, if you drop a 5‑peso coin, the sensor identifies it and displays the amount on a screen. This project demonstrates practical knowledge in Arduino programming, electronics, and user interface integration.</p>
+          </div>
+          <div class="project">
+            <h4>SPARTHA — Campus Assistant (Group Project)</h4>
+            <p>Part of the development and documentation team for SPARTHA, a website research designed to help BSU students navigate the campus, find rooms, and get instant answers through an integrated chatbot.</p>
+          </div>
+        </div>
+
+        <!-- Contact Panel -->
+       <div id="contact" class="content-panel" style="display:none;">
+  <h3>Contacts</h3>
+
+  <div id="contactsList" style="margin-top:10px; line-height:1.5;">
+    <p>Email: <a href="mailto:christiancustodiomendoza@gmail.com">christiancustodiomendoza@gmail.com</a></p>
+    <p>Facebook: <a href="https://www.facebook.com/christian.mendoza.227948/" target="_blank" rel="noopener noreferrer">facebook.com/christian.mendoza.227948</a></p>
+    <p>Instagram: <a href="https://instagram.com/chris.mendoza.dev" target="_blank" rel="noopener noreferrer">instagram.com/chris.mendoza.dev</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/christian-mendoza-portfolio" target="_blank" rel="noopener noreferrer">linkedin.com/in/christian-mendoza-portfolio</a></p>
+    <p>GitHub: <a href="https://github.com/christianM-dev" target="_blank" rel="noopener noreferrer">github.com/christianM-dev</a></p>
+  </div>
+</div>
+
+<script>
+  const contactsTitle = document.getElementById('showContacts');
+  const contactsList = document.getElementById('contactsList');
+
+  contactsTitle.addEventListener('click', () => {
+    if(contactsList.style.display === 'none') {
+      contactsList.style.display = 'block';
+      contactsList.scrollIntoView({behavior: "smooth"});
+    } else {
+      contactsList.style.display = 'none';
+    }
+  });
+</script>
+
+</div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JS for panel switching -->
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const buttons = document.querySelectorAll('.nav-btn');
+    const panels = document.querySelectorAll('.content-panel');
+    const title = document.getElementById('sectionTitle');
+    const subtitle = document.getElementById('sectionSub');
+    const contentBox = document.getElementById('contentBox');
+
+    const sectionMeta = {
+      about: { title: 'About', sub: 'Short bio & overview' },
+      education: { title: 'Education', sub: 'Academic background' },
+      skills: { title: 'Skills', sub: 'Technical & Soft skills' },
+      projects: { title: 'Projects', sub: 'Selected works' },
+      contact: { title: 'Contacts', sub: 'Get in touch' }
+    };
+
+    function showPanel(name) {
+      panels.forEach(p => {
+        p.style.display = p.id === name ? 'block' : 'none';
+        if(p.id===name){p.classList.remove('fade-in'); void p.offsetWidth; p.classList.add('fade-in');}
+      });
+      buttons.forEach(b => b.classList.toggle('active', b.dataset.target===name));
+      title.textContent = sectionMeta[name].title;
+      subtitle.textContent = sectionMeta[name].sub;
+      contentBox.focus();
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => showPanel(btn.dataset.target));
+      btn.addEventListener('keyup', e => { if(e.key==='Enter'||e.key===' ') showPanel(btn.dataset.target); });
+    });
+
+    showPanel('about');
+  });
+  </script>
+</body>
+</html>
